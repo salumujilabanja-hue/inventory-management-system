@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <h2 class="mb-4">🗃️ Dashboard - Inventory Management System</h2>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Total Products</h5>
+                <h3>{{ total_products }}</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Low Stock</h5>
+                <h3>{{ low_stock }}</h3>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success mb-3">
+            <div class="card-body">
+                <h5 class="card-title">Sales Today</h5>
+                <h3>{{ total_sales_today }}</h3>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4">
+    <a href="/core/products/" class="btn btn-primary btn-lg me-3">📦 View All Products</a>
+    <a href="/core/products/add/" class="btn btn-success btn-lg me-3">➕ Add New Product</a>
+    <a href="/core/sell/" class="btn btn-danger btn-lg">💰 Sell Product</a>
+</div>
+{% endblock %}
